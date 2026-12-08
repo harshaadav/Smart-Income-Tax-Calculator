@@ -143,6 +143,6 @@ This is an **estimate only and not professional tax advice**. Rules and limits c
 ## Author
 
 **Harsha Adav**, First-year B.Tech Student
-[GitHub](https://github.com/harshaadav) · [LinkedIn](www.linkedin.com/in/harsha-adav-737437432)
+[GitHub](https://github.com/harshaadav) · [LinkedIn](https://www.linkedin.com/in/harsha-adav-737437432/)
 
 If you found this useful, please give it a star ⭐
